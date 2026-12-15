@@ -22,6 +22,34 @@ public class Main extends javax.swing.JFrame {
         cases[0] = new PrivacyCase("The Always-On Microphone",
                 "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
                 ,"audio recordings");
+        
+        cases[1] = new AlgorithmCase("The Biased Hiring Bot",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"gender bias");
+        
+        cases[2] = new MisinformationCase("The Always-On Microphone",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"audio recordings");
+        
+        cases[3] = new IntellectualPropertyCase("The Always-On Microphone",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"audio recordings");
+        
+        cases[4] = new PrivacyCase("The Always-On Microphone",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"audio recordings");
+        
+        cases[5] = new AlgorithmCase("The Always-On Microphone",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"audio recordings");
+        
+        cases[6] = new MisinformationCase("The Always-On Microphone",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"audio recordings");
+        
+        cases[7] = new IntellectualPropertyCase("The Always-On Microphone",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"audio recordings");
     }
 
     /**
