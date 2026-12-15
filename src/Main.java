@@ -1,3 +1,4 @@
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -9,6 +10,8 @@
  */
 public class Main extends javax.swing.JFrame {
     
+    public static EthicsCase [] cases = new EthicsCase [8];
+    
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Main.class.getName());
 
     /**
@@ -16,6 +19,9 @@ public class Main extends javax.swing.JFrame {
      */
     public Main() {
         initComponents();
+        cases[0] = new PrivacyCase("The Always-On Microphone",
+                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
+                ,"audio recordings");
     }
 
     /**
@@ -33,11 +39,11 @@ public class Main extends javax.swing.JFrame {
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGap(0, 600, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGap(0, 500, Short.MAX_VALUE)
         );
 
         pack();
