@@ -22,6 +22,34 @@ public class Main extends javax.swing.JFrame {
         cases[0] = new PrivacyCase("The Always-On Microphone",
                 "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
                 ,"audio recordings");
+        
+        cases[1] = new AlgorithmCase("The Biased Hiring Bot",
+                "A tech company's AI screening tool ranked male applicants higher than equally qualified female applicants."
+                ,"gender bias");
+        
+        cases[2] = new MisinformationCase("The Deepfake Politician",
+                "A deepfake video of a candidate saying things they never said spread widely online during an election before being identified as fake."
+                ,"deepfake video");
+        
+        cases[3] = new IntellectualPropertyCase("AI Trained on Artist Work",
+                "An AI image generator was trained on millions of artworks scraped without permission. Artists receive no credit or payment."
+                ,"AI-generated art");
+        
+        cases[4] = new PrivacyCase("Access on personal account",
+                "Some website have access on people's personal document and collect the information"
+                ,"Interpretation on personal information");
+        
+        cases[5] = new AlgorithmCase("Lower accuracy to Black patients",
+                "Computer-aided diagnosis (CAD) systems have been found to return lower accuracy results for Black patients than white patients."
+                ,"Racial bias");
+        
+        cases[6] = new MisinformationCase("Challenge from survey bots",
+                "A script or program that is written to complete a survey multiple times, often generating hundreds to thousands of responses with fraudulent information, with the goal of receiving multiple promised compensations."
+                ,"Incorrect data from survery bots");
+        
+        cases[7] = new IntellectualPropertyCase("AI access to online property",
+                "AI models always have access to read from internet and train themselves without permisson by the owner."
+                ,"AI access");
     }
 
     /**
