@@ -16,6 +16,8 @@ public class sn7 extends javax.swing.JFrame {
      */
     public sn7() {
         initComponents();
+        jLabel1.setText("Senario #7: "+Main.cases[6].getCaseTitle());
+        jTextArea2.setText(Main.cases[6].getCaseDescription());
     }
 
     /**
@@ -132,6 +134,13 @@ public class sn7 extends javax.swing.JFrame {
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
         // TODO add your handling code here:
+        String choice = "";
+        if (jRadioButton1.isSelected()){
+            choice = "Ethical";
+        }else if (jRadioButton2.isSelected()){
+            choice = "Unethical";
+        }
+        Main.cases[6].verdict = new Verdict(Main.cases[6].getCaseTitle(), choice, jTextArea1.getText());
         new sn8().setVisible(true);
         this.setVisible(false);
     }//GEN-LAST:event_jButton1ActionPerformed

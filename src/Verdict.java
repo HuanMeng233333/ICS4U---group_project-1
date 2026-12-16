@@ -45,6 +45,10 @@ public class Verdict{
         this.studentVerdict = studentVerdict;
     }
     
+    public String getStudentVerdict(){
+        return studentVerdict;
+    }
+    
     public String toString(){
         return "CaseTitle: " + caseTitle + "\n" 
             + "Student Verdict: " + studentVerdict + "\n" 
