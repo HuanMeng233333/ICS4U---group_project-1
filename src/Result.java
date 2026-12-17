@@ -20,6 +20,19 @@ public class Result extends javax.swing.JFrame {
                 count++;
             }
         }
+        if (count >= 0 && count <=2){
+            jTextArea1.setText("profile name: The Tech Optimist\n" +
+                                "profile description: You see technology as largely a force for good. You tend to trust that companies and developers have good intentions.");
+        }else if (count>2 && count<=4){
+            jTextArea1.setText("profile name: The Cautious Realist\n" +
+                                "profile description: You see both the benefits and dangers of technology. You believe progress is good, but needs rules and accountability.");
+        }else if (count>4 && count<=6){
+            jTextArea1.setText("profile name: The Critical Thinker\n" +
+                                "profile description: You are skeptical of how technology is being used. You believe the tech industry needs serious reform to protect people.");
+        }else{
+            jTextArea1.setText("profile name: The Ethics Watchdog\n" +
+                                "profile description: You believe technology is causing more harm than good right now. You think strong laws and ethical standards are urgently needed.");
+        }
         jLabel2.setText(String.valueOf(count));
         jLabel3.setText(String.valueOf(8-count));
     }
