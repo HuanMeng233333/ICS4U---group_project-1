@@ -68,6 +68,7 @@ public class Result extends javax.swing.JFrame {
         jLabel5.setText("Unethical");
 
         jTextArea1.setColumns(20);
+        jTextArea1.setLineWrap(true);
         jTextArea1.setRows(5);
         jScrollPane1.setViewportView(jTextArea1);
 
