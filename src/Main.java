@@ -27,18 +27,29 @@ public class Main extends javax.swing.JFrame {
         int count = 0;
         String [] [] data = new String [8] [3];
         try{
-            Scanner fileInput = new Scanner(new File("CasesData.text"));
+            Scanner fileInput = new Scanner(new File("Cases.txt"));
+            
             while (fileInput.hasNext()){
                 String output = fileInput.nextLine();
                 String [] info = output.split(",");
-                data[count][0] = info[0];
-                data[count][1] = info[1];
-                data[count][2] = info[2];
+                if (info[0].equals("Privacy"))
+                    cases[count] = new PrivacyCase(info[1],info[2],info[3]);
+                else if (info[0].equals("Algorithm"))
+                    cases[count] = new AlgorithmCase(info[1],info[2],info[3]);
+                else if (info[0].equals("Misinformation"))
+                    cases[count] = new MisinformationCase(info[1],info[2],info[3]);
+                else if (info[0].equals("IntellectualProperty"))
+                    cases[count] = new IntellectualPropertyCase(info[1],info[2],info[3]);
+                data[count][0] = info[1];
+                data[count][1] = info[2];
+                data[count][2] = info[3];
+                count++;
             }
             fileInput.close();
         }catch(IOException ioException){
             System.err.println("Java Exception: " + ioException);
         }
+        /*
         cases[0] = new PrivacyCase(data[0][0],data[0][1],data[0][2]);
         
         cases[1] = new AlgorithmCase(data[1][0],data[1][1],data[1][2]);
@@ -54,50 +65,7 @@ public class Main extends javax.swing.JFrame {
         cases[6] = new MisinformationCase(data[6][0],data[6][1],data[6][2]);
         
         cases[7] = new IntellectualPropertyCase(data[7][0],data[7][1],data[7][2]);
-        /*
-        cases[0] = new PrivacyCase("The Always-On Microphone",
-                "A smart speaker company recorded household conversations even when the device was not activated. Employees reviewed the recordings."
-                ,"audio recordings");
-        
-        cases[1] = new AlgorithmCase("The Biased Hiring Bot",
-                "A tech company's AI screening tool ranked male applicants higher than equally qualified female applicants."
-                ,"gender bias");
-        
-        cases[2] = new MisinformationCase("The Deepfake Politician",
-                "A deepfake video of a candidate saying things they never said spread widely online during an election before being identified as fake."
-                ,"deepfake video");
-        
-        cases[3] = new IntellectualPropertyCase("AI Trained on Artist Work",
-                "An AI image generator was trained on millions of artworks scraped without permission. Artists receive no credit or payment."
-                ,"AI-generated art");
-        
-        cases[4] = new PrivacyCase("Access on personal accoun new AlgorithmCase("The Biased Hiring Bot",
-                "A tech company's AI screening tool ranked male applicants higher than equally qualified female applicants."
-                ,"gender bias");
-        
-        cases[2] = new MisinformationCase("The Deepfake Politician",
-                "A deepfake video of a candidate saying things they never said spread widely online during an election before being identified as fake."
-                ,"deepfake video");
-        
-        cases[3] = new IntellectualPropertyCase("AI Trained on Artist Work",
-                "An AI image generator was trained on millions of artworks scraped without permission. Artists receive no credit or payment."
-                ,"AI-generated art");t",
-                "Some website have access on people's personal document and collect the information"
-                ,"Interpretation on personal information");
-        
-        cases[5] = new AlgorithmCase("Lower accuracy to Black patients",
-                "Computer-aided diagnosis (CAD) systems have been found to return lower accuracy results for Black patients than white patients."
-                ,"Racial bias");
-        
-        cases[6] = new MisinformationCase("Challenge from survey bots",
-                "A script or program that is written to complete a survey multiple times, often generating hundreds to thousands of responses with fraudulent information, with the goal of receiving multiple promised compensations."
-                ,"Incorrect data from survery bots");
-        
-        cases[7] = new IntellectualPropertyCase("AI access to online property",
-                "AI models always have access to read from internet and train themselves without permisson by the owner."
-                ,"AI access");
         */
-        
     }
 
     /**
