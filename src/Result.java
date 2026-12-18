@@ -7,6 +7,11 @@
  *
  * @author ozzie
  */
+
+import java.io.IOException;
+import java.io.FileWriter;
+import java.io.PrintWriter;
+
 public class Result extends javax.swing.JFrame {
 
     /**
@@ -35,8 +40,18 @@ public class Result extends javax.swing.JFrame {
         }
         jLabel2.setText(String.valueOf(count));
         jLabel3.setText(String.valueOf(8-count));
+        
+        try{
+            FileWriter fw = new FileWriter ("Result.txt",true);
+            PrintWriter pw = new PrintWriter (fw);
+            for (int i=0; i<8; i++){
+                pw.println(Main.cases[i].verdict.getCaseTitle()+","+Main.cases[i].verdict.getReason()+","+Main.cases[i].verdict.getStudentVerdict());
+            }
+            pw.close();
+        }catch(IOException ioException){
+            System.err.println("Java Exception: " + ioException);
+        }
     }
-
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -68,6 +83,7 @@ public class Result extends javax.swing.JFrame {
         jLabel5.setText("Unethical");
 
         jTextArea1.setColumns(20);
+        jTextArea1.setLineWrap(true);
         jTextArea1.setRows(5);
         jScrollPane1.setViewportView(jTextArea1);
 

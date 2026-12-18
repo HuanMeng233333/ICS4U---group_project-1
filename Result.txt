@@ -1,0 +1,8 @@
+The Always-On Microphone,123,Ethical
+The Biased Hiring Bot,234,Unethical
+The Deepfake Politician,345,Unethical
+AI Trained on Artist Work,456,Ethical
+Access on personal account,66,Unethical
+Lower accuracy to Black patients,66,Unethical
+Challenge from survey bot",66,Ethical
+AI access to online property,66,Ethical
