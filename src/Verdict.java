@@ -15,6 +15,10 @@ public class Verdict{
     private static int count = 0;
     private static final String DEFAULT = "Empty";
     
+    
+    /**
+     * 
+     */
     public Verdict(){
         this.caseTitle = DEFAULT;
         this.studentVerdict = DEFAULT;
@@ -22,6 +26,13 @@ public class Verdict{
         this.count++;
     }
     
+    
+    /**
+     * 
+     * @param caseTitle
+     * @param studentVerdict
+     * @param reason 
+     */
     public Verdict(String caseTitle,String studentVerdict, String reason){
         this.caseTitle = caseTitle;
         this.studentVerdict = studentVerdict;
@@ -29,26 +40,57 @@ public class Verdict{
         this.count++;
     }
     
+    
+    /**
+     * 
+     * @param caseTitle 
+     */
     public void setCaseTitle(String caseTitle){
         this.caseTitle = caseTitle;
     }
     
+    
+    
+   /**
+    * 
+    * @return 
+    */
     public String getCaseTitle(){
         return caseTitle;
     }
     
+    
+    /**
+     * 
+     * @param reason 
+     */
     public void setReason(String reason){
         this.reason = reason;
     }
     
+    
+    /**
+     * 
+     * @return 
+     */
     public String getReason(){
         return reason;
     }
     
+    
+    /**
+     * 
+     * @param studentVerdict 
+     */
     public void setStudentVerdict(String studentVerdict){
         this.studentVerdict = studentVerdict;
     }
     
+    
+    /**
+     * 
+     * @return 
+     */
     public String getStudentVerdict(){
         return studentVerdict;
     }

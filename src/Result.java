@@ -20,11 +20,15 @@ public class Result extends javax.swing.JFrame {
     public Result() {
         initComponents();
         int count = 0;
+        
+        //decide level use loop
         for (int i=0; i<Main.cases.length; i++){
             if (Main.cases[i].verdict.getStudentVerdict().equals("Ethical")){
                 count++;
             }
         }
+        
+    
         if (count >= 0 && count <=2){
             jTextArea1.setText("profile name: The Tech Optimist\n" +
                                 "profile description: You see technology as largely a force for good. You tend to trust that companies and developers have good intentions.");

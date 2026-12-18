@@ -14,6 +14,8 @@ public class sn7 extends javax.swing.JFrame {
     /**
      * Creates new form sn7
      */
+    
+    //get text for sn7
     public sn7() {
         initComponents();
         jLabel1.setText("Senario #7: "+Main.cases[6].getCaseTitle());
@@ -135,6 +137,8 @@ public class sn7 extends javax.swing.JFrame {
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
         // TODO add your handling code here:
+        
+        //decide which button chosen and save values
         String choice = "";
         if (jRadioButton1.isSelected()){
             choice = "Ethical";
@@ -142,6 +146,8 @@ public class sn7 extends javax.swing.JFrame {
             choice = "Unethical";
         }
         Main.cases[6].verdict = new Verdict(Main.cases[6].getCaseTitle(), choice, jTextArea1.getText());
+        
+        //jump to next page
         new sn8().setVisible(true);
         this.setVisible(false);
     }//GEN-LAST:event_jButton1ActionPerformed
