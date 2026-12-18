@@ -53,11 +53,10 @@ public class EthicsCase{
         return category;
     }
     
+    public void ohhhh(){
+        System.out.println("ohh");
+    }
     
-    /**
-     * 
-     * @return 
-     */
     public String toString(){
         return "Title: " + caseTitle + "\n" 
             + "Description: " + description + "\n" 

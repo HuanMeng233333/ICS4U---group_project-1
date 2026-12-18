@@ -12,15 +12,18 @@ public class Verdict{
     private String caseTitle;
     private String studentVerdict;
     private String reason;
+    private static int count = 0;
+    private static final String DEFAULT = "Empty";
     
     
     /**
      * 
      */
     public Verdict(){
-        this.caseTitle = "Empty";
-        this.studentVerdict = "Empty";
-        this.reason = "Empty";
+        this.caseTitle = DEFAULT;
+        this.studentVerdict = DEFAULT;
+        this.reason = DEFAULT;
+        this.count++;
     }
     
     
@@ -34,6 +37,7 @@ public class Verdict{
         this.caseTitle = caseTitle;
         this.studentVerdict = studentVerdict;
         this.reason = reason;
+        this.count++;
     }
     
     
@@ -91,11 +95,10 @@ public class Verdict{
         return studentVerdict;
     }
     
+    public static int getCount(){
+        return count;
+    }
     
-    /**
-     * 
-     * @return 
-     */
     public String toString(){
         return "CaseTitle: " + caseTitle + "\n" 
             + "Student Verdict: " + studentVerdict + "\n" 
