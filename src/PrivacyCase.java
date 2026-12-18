@@ -20,6 +20,11 @@ public class PrivacyCase extends EthicsCase{
         return dataType;
     }
     
+    @Override
+    public void ohhhh(){
+        System.out.println("Let's gooo");
+    }
+    
     public String toString(){
         return "Title: " + getCaseTitle() + "\n" 
             + "Description: " + getCaseDescription() + "\n" 
