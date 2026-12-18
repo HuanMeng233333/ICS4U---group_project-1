@@ -20,6 +20,11 @@ public class AlgorithmCase extends EthicsCase{
         return biasType;
     }
     
+    @Override
+    public void ohhhh(){
+        System.out.println("N1ceeeee");
+    }
+    
     public String toString(){
         return "Title: " + getCaseTitle() + "\n" 
             + "Description: " + getCaseDescription() + "\n" 
