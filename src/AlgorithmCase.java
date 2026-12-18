@@ -7,19 +7,42 @@
  *
  * @author 350332828
  */
+
+//creat AlgorithmCase extends EthicsCase
 public class AlgorithmCase extends EthicsCase{
     
+    
+    /**
+     * @param biasType
+     */
     private String biasType;
     
+    
+    /**
+     * 
+     * @param caseTitle
+     * @param description
+     * @param biasType 
+     */
     public AlgorithmCase(String caseTitle, String description, String biasType){
         super(caseTitle, description,"AlgorithmCase");
         this.biasType = biasType;
     }
     
+    
+    /**
+     * 
+     * @return 
+     */
     public String getBiasType(){
         return biasType;
     }
     
+    
+    /**
+     * 
+     * @return 
+     */
     public String toString(){
         return "Title: " + getCaseTitle() + "\n" 
             + "Description: " + getCaseDescription() + "\n" 

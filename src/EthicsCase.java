@@ -14,24 +14,50 @@ public class EthicsCase{
     private String category;
     public Verdict verdict;
     
+    
+    /**
+     * 
+     * @param caseTitle
+     * @param description
+     * @param category 
+     */
     public EthicsCase(String caseTitle, String description, String category){
         this.caseTitle = caseTitle;
         this.description = description;
         this.category = category;
     }
     
+    
+    /**
+     * 
+     * @return 
+     */
     public String getCaseTitle(){
         return caseTitle;
     }
     
+    
+    /**
+     * 
+     * @return 
+     */
     public String getCaseDescription(){
         return description;
     }
     
+    /**
+     * 
+     * @return 
+     */
     public String getCaseCategory(){
         return category;
     }
     
+    
+    /**
+     * 
+     * @return 
+     */
     public String toString(){
         return "Title: " + caseTitle + "\n" 
             + "Description: " + description + "\n" 
